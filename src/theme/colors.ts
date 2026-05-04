@@ -1,0 +1,15 @@
+export const K = {
+  bg: '#0F1923',
+  surface: '#1A2530',
+  surface2: '#243040',
+  surface3: '#2D3A4A',
+  green: '#22A855',
+  greenDim: '#1A7A40',
+  amber: '#F59E0B',
+  danger: '#EF4444',
+  textPrimary: '#FFFFFF',
+  textSecondary: '#8B9BB4',
+  textMuted: '#5A6A80',
+  border: 'rgba(255,255,255,0.08)',
+  borderGreen: 'rgba(34,168,85,0.3)',
+} as const;
